@@ -1,6 +1,6 @@
 <div align="center">
 
-#  Karan Sharma here
+#  Karan Sharma
 
 ### Generative AI | NLP | LLMs
 
