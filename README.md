@@ -1,6 +1,6 @@
 <div align="center">
 
-#  Hi, I'm Karan Sharma
+#  Karan Sharma here
 
 ### Generative AI | NLP | LLMs
 
